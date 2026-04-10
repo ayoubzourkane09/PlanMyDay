@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlanMyDay</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- BG -->
+<div class="bg-grid"></div>
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo"><img src="plan my day.png" alt=""></div>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#levels">Levels</a></li>
+  </ul>
+  <a href="dashboard.html" class="nav-btn">Start for free →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">⚡ Personal Performance Management System</div>
+
+  <h1 class="hero-title">
+    to focus.<br>
+    Accomplished.<br>
+    <span class="gradient">Rise up.</span>
+  </h1>
+
+  <p class="hero-sub">
+   PlanMyDay is not just a task app — it’s a complete system that tracks your productivity, rewards you with XP points, and turns your day into a true upscaling experience.
+  </p>
+
+  <div class="hero-buttons">
+    <a href="dashboard.html" class="btn-primary">🚀 Start now — for free</a>
+    <a href="#features" class="btn-outline">Discover the features</a>
+  </div>
+
+  <div class="hero-stats">
+    <div>
+      <div class="hero-stat-num" id="cntTasks">0</div>
+      <div class="hero-stat-label">Registered task</div>
+    </div>
+    <div>
+      <div class="hero-stat-num" id="cntSessions">0</div>
+      <div class="hero-stat-label">Focus session</div>
+    </div>
+    <div>
+      <div class="hero-stat-num" id="cntXP">0</div>
+      <div class="hero-stat-label">XP point</div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="section-label">Features</div>
+  <h2 class="section-heading">Everything you need in one place</h2>
+  <p class="section-desc">Professional tools designed to transform the chaos of your day into real, measurable productivity.</p>
+
+  <div class="features-grid">
+
+    <div class="feat-card big">
+      <div class="feat-visual">📊</div>
+      <div>
+        <span class="feat-icon" style="font-size:1.2rem;margin-bottom:.4rem">Productivity Score</span>
+        <div class="feat-title">Daily productivity points</div>
+        <div class="feat-desc">A smart system that calculates your performance numerically: tasks completed + hours focused - tasks left undone. One number tells you everything about your day.</div>
+      </div>
+    </div>
+
+    <div class="feat-card">
+      <span class="feat-icon">📋</span>
+      <div class="feat-title">Smart task management</div>
+      <div class="feat-desc">Automatic priorities, sorting by type, deadlines that automatically turn into HIGH PRIORITY as they approach.</div>
+    </div>
+
+    <div class="feat-card">
+      <span class="feat-icon">⏱️</span>
+      <div class="feat-title">Focus Timer Professional</div>
+      <div class="feat-desc">25/50 minute Pomodoro sessions with Progress Ring, task selection, and automatic recording for each session.</div>
+    </div>
+
+    <div class="feat-card">
+      <span class="feat-icon">📈</span>
+      <div class="feat-title">Weekly analyses</div>
+      <div class="feat-desc">Activity heatmap, graphs, comparison of the current week with the past week, most productive day.</div>
+    </div>
+
+    <div class="feat-card">
+      <span class="feat-icon">⚡</span>
+      <div class="feat-title">XP & Levels System</div>
+      <div class="feat-desc">Each mission = +10 XP, each session = +20 XP. Level up from Starter to Elite with the Level Up animation.</div>
+    </div>
+
+    <div class="feat-card">
+      <span class="feat-icon">🏆</span>
+      <div class="feat-title">Achievements</div>
+      <div class="feat-desc">Real achievement badges unlock automatically as you progress, from your first mission up to 500 XP.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- XP SECTION -->
+<section class="xp-section" id="levels">
+  <div class="xp-inner">
+    <div class="xp-text">
+      <h2>rise from <span style="color:var(--accent3)">Starter</span><br>to <span style="color:var(--cyan)">Elite</span></h2>
+      <p>A leveling system designed to make you feel like you're making real progress. Every XP point you collect reflects real effort you've put in.</p>
+      <a href="dashboard.html" class="btn-primary" style="display:inline-block">Start your journey ⚡</a>
+    </div>
+    <div class="xp-visual">
+      <div class="level-row">
+        <div class="level-num">1</div>
+        <div class="level-info">
+          <div class="level-name">Starter</div>
+          <div class="level-xp">0 XP</div>
+          <div class="level-bar"><div class="level-bar-fill" style="width:100%"></div></div>
+        </div>
+      </div>
+      <div class="level-row">
+        <div class="level-num">2</div>
+        <div class="level-info">
+          <div class="level-name">Focused</div>
+          <div class="level-xp">100 XP</div>
+          <div class="level-bar"><div class="level-bar-fill" style="width:70%;background:linear-gradient(90deg,#06b6d4,#6366f1)"></div></div>
+        </div>
+
+        
+      </div>
+      <div class="level-row">
+        <div class="level-num">3</div>
+        <div class="level-info">
+          <div class="level-name">Productive</div>
+          <div class="level-xp">250 XP</div>
+          <div class="level-bar"><div class="level-bar-fill" style="width:45%;background:linear-gradient(90deg,#10b981,#06b6d4)"></div></div>
+        </div>
+      </div>
+      <div class="level-row">
+        <div class="level-num">4</div>
+        <div class="level-info">
+          <div class="level-name">Achiever</div>
+          <div class="level-xp">500 XP</div>
+          <div class="level-bar"><div class="level-bar-fill" style="width:20%;background:linear-gradient(90deg,#f59e0b,#10b981)"></div></div>
+        </div>
+      </div>
+      <div class="level-row">
+        <div class="level-num">5</div>
+        <div class="level-info">
+          <div class="level-name">Elite ✨</div>
+          <div class="level-xp">2000 XP</div>
+          <div class="level-bar"><div class="level-bar-fill" style="width:5%;background:linear-gradient(90deg,#ef4444,#f59e0b)"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>?Ready to start<br><span style="color:var(--accent3)">.Today is not tomorrow</span></h2>
+  <p>100% free — no registration, no email. Just open and get started.</p>
+  <a href="dashboard.html" class="btn-primary" style="font-size:1.1rem; padding:1rem 3rem">🚀 Get started with PlanMyDay</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>⚡ FocusOS — Personal Performance Management System</div>
+  <div>Built by Arab producers</div>
+</footer>
+
+<!-- ══════════════ JAVASCRIPT ══════════════ -->
+<script>
+const s = JSON.parse(localStorage.getItem('focusos') || '{}');
+
+const stats = {
+  cntTasks: s.tasks?.filter(t => t.done).length || 0,
+  cntSessions: s.sessions?.length || 0,
+  cntXP: s.xp || 0
+};
+
+Object.entries(stats).forEach(([id, val]) => {
+  const el = document.getElementById(id);
+  if (!el || !val) return;
+
+  let n = 0, step = Math.ceil(val / 40);
+  const i = setInterval(() => {
+    n = Math.min(n + step, val);
+    el.textContent = n;
+    if (n === val) clearInterval(i);
+  }, 30);
+});
+
+
+
+</script>
+
+</body>
+</html>
